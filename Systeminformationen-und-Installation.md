@@ -29,7 +29,7 @@ Vor der Installation müssen folgende Pakete installiert sein:
 
    In der Datei .env den Profilwert auf bahmni-standard ändern:
    ```bash
-   COMPOSE_PROFILES=bahmni-standard
+   COMPOSE_PROFILES=bahmni-standard,metabase
 
 3. **Images herunterladen**
    ```bash
@@ -42,3 +42,7 @@ Vor der Installation müssen folgende Pakete installiert sein:
 5. **Bahmni starten**
    ```bash
    docker compose up -d
+6. **Odoo 16 konfigurieren**
+    Da Odoo 16 einen permission denied Error wirft muss folgender Befehl beim ersten Start ausgeführt werden. 
+    ```bash
+    docker compose exec -it --user root odoo chown -R odoo:odoo /var/lib/odoo/filestore && docker compose restart odoo
