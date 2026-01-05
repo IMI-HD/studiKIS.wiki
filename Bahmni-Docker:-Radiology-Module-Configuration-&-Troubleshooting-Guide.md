@@ -179,23 +179,17 @@ DELETE FROM failed_events;
 
 ---
 
-## 4. Metadata Import (OpenMRS Initializer)
-
-When importing CSVs for concepts, **the folder name is critical**. The Initializer module uses the folder name to decide which parser to use.
-
-**Correct Directory Structure:**
-
-* `configuration/concepts/` -> Put `X-ray_concepts.csv` here.
-* `configuration/conceptreferenceterms/` -> Put `PACS_Procedure_Codes_Reference_Terms.csv` here. (You must create this folder manually).
-* `configuration/conceptsets/` -> Put `Organs_Group_concept_sets.csv` here.
-
-**Important:** Do **not** put human-readable Excel exports or CSV mapping files that do not strictly follow the OpenMRS CSV format into these folders, or OpenMRS will crash on startup.
-
----
-
-## 5. Known "Red Herrings" (Ignore these)
+## 4. Known "Red Herrings" (Ignore these)
 
 **Log Error:** `File not found /openmrs/data/bahmni_config/openmrs/observationsAdder/CurrentMonthOfTreatment.groovy`
 
 * **Status:** Safe to ignore.
 * **Context:** This error appears frequently in Bahmni logs but does not impact the Radiology order flow or HL7 generation. Do not waste time trying to fix this unless you specifically need that Groovy script functionality.
+
+---
+
+## 5. Metadata Import (OpenMRS Initializer)
+
+It is currently in progress to automate the correct mapping of all radiology orders. Manual Mapping was done once along the Bahmni doku on this page: "https://bahmni.atlassian.net/wiki/spaces/BAH/pages/24969224/Map+PACS+procedure+codes"
+
+---
