@@ -5,4 +5,6 @@ Hier dokumentieren wir die **Implementierung von [Bahmni](https://www.bahmni.org
 
 ## 📖 Inhalt
 
-- [Systeminformationen und Installation](Systeminformationen-und-Installation)
+- [1. Systeminformationen und Installation](1. Systeminformationen-und-Installation)
+- [2. Bahmni Formulare konfigurieren](2. Bahmni Formulare konfigurieren)
+- [3. Bahmni Docker: Radiology Module Configuration & Troubleshooting Guide](3. Bahmni Docker: Radiology Module Configuration & Troubleshooting Guide)
