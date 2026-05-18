@@ -10,3 +10,4 @@ Hier dokumentieren wir die **Implementierung von [Bahmni](https://www.bahmni.org
 * [3. Bahmni Formulare konfigurieren](3.-Bahmni-Formulare-konfigurieren)
 * [4. Konfigurations‐ und Fehlerbehebungsleitfaden für das Radiologie‐Modul](4.-Konfigurations‐-und-Fehlerbehebungsleitfaden-für-das-Radiologie‐Modul)
 * [5. Nutzerrollen](5.-Nutzerrollen)
+* [6. Deutsche Sprache Konfigurieren](6.-Deutsche Sprache Konfigurieren)
